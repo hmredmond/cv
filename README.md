@@ -21,6 +21,7 @@ npm run dev                        # http://localhost:3000/cv
 1. Edit `src/content/cv.ts`.
 2. `npm run check` — lint, type-check, build and run the Playwright suite.
 3. `npm run pdf` — regenerate the downloadable PDF from the print styles.
+   `npm run screenshots` — refresh the side-project screenshots (or `npm run screenshots -- probly` for one).
 4. Commit and push to `master`; the workflow tests and deploys.
 
 ## What the tests cover

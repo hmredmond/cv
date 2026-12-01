@@ -56,7 +56,7 @@ export const roles: Role[] = [
     start: "Apr 2025",
     end: "Present",
     summary:
-      "Front end focused full-stack engineer with QA responsibilities, on Keyloop's automotive retail platform — software used by dealerships and vehicle manufacturers worldwide to run sales, aftersales and customer engagement.",
+      "Front end focused full-stack engineer with QA responsibilities, building Sales Hub — Keyloop's new platform that takes dealership sales teams from lead capture to signed contract in one connected workflow.",
     bullets: [
       "Lead on the front end while working across the full stack to deliver features end to end.",
       "Share responsibility for QA: write and maintain Playwright end-to-end and unit tests, so regressions are caught before release rather than by users.",
@@ -86,7 +86,7 @@ export const roles: Role[] = [
     summary:
       "Principal front end engineer at a football data and analytics company (acquired by Hudl), overseeing front end development across all products.",
     bullets: [
-      "Led front end development of IQ Live, a real-time product that visualises live football data for pitch-side analysis, plus its internal support tooling.",
+      "Led front end development of IQ Live, StatsBomb's matchday analytics platform visualising live football data for pitch-side analysis, plus its internal support tooling.",
       "Founded the \"Kitbag\" design system team and built a shared React component library, documented in Storybook, so every product shipped a consistent UI faster.",
       "Set front end standards across all product teams, letting developers move between projects without relearning conventions.",
       "Line-managed and mentored six front end developers, and built a close working relationship with the engineering team in Cairo.",
