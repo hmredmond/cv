@@ -119,3 +119,11 @@
     break-inside: avoid;
   }
 }
+
+/* ---------- Portfolio cover palettes (decorative) ---------- */
+.cover-saleshub { --cover-a: #dbe8ff; --cover-b: #eef3ff; --cover-ink: #1d3a8a; --cover-card: #ffffff; --cover-line: #93a9df; }
+.cover-iqlive   { --cover-a: #d9f2e3; --cover-b: #eef8f1; --cover-ink: #0f5132; --cover-card: #ffffff; --cover-line: #8cc4a5; }
+.cover-kitbag   { --cover-a: #f6e3d3; --cover-b: #fbf1e8; --cover-ink: #7a3412; --cover-card: #ffffff; --cover-line: #d9ae8d; }
+.dark .cover-saleshub { --cover-a: #1b2847; --cover-b: #141c30; --cover-ink: #b8ccff; --cover-card: #0f1626; --cover-line: #3a4f80; }
+.dark .cover-iqlive   { --cover-a: #143426; --cover-b: #0f231a; --cover-ink: #9fe0bb; --cover-card: #0b1a13; --cover-line: #2f6b4b; }
+.dark .cover-kitbag   { --cover-a: #3a2416; --cover-b: #261810; --cover-ink: #f3c4a0; --cover-card: #1c120c; --cover-line: #6e4a31; }

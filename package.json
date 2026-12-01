@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
     "pdf": "node scripts/make-pdf.mjs",
-    "check": "npm run lint && npm run typecheck && npm run build && npm run test:e2e"
+    "check": "npm run lint && npm run typecheck && npm run build && npm run test:e2e",
+    "screenshots": "node scripts/capture-screenshots.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

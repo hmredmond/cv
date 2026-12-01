@@ -12,6 +12,7 @@ Next.js (App Router, TypeScript) + Tailwind CSS v4, statically exported to GitHu
 - `npm run dev` — local dev at http://localhost:3000/cv
 - `npm run check` — lint, type-check, build and Playwright tests (run before every commit)
 - `npm run pdf` — after a build, regenerate `public/assets/files/hannah_redmond_fed_cv.pdf` from the print styles
+- `npm run screenshots` — capture side-project screenshots into `public/assets/images/side-projects/` (run on a machine with normal internet access; add `-- <slug>` for one)
 
 ## Rules
 - CV bullets: action + scope + outcome. Never invent metrics, employers, dates or technologies.

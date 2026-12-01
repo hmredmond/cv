@@ -1,6 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { roles } from "../src/content/cv";
+import { featured } from "../src/content/portfolio";
 
 const pages = [
   { name: "CV", path: "./" },
@@ -32,13 +33,34 @@ test.describe("content", () => {
     expect(res.headers()["content-type"]).toContain("pdf");
   });
 
+  test("portfolio shows featured work, side projects and earlier work", async ({ page }) => {
+    await page.goto("projects/");
+    for (const p of featured) {
+      await expect(page.getByRole("heading", { level: 3, name: p.title })).toBeVisible();
+    }
+    for (const name of ["Featured work", "Side projects", "Earlier work"]) {
+      await expect(page.getByRole("heading", { level: 2, name })).toBeVisible();
+    }
+  });
+
+  test("portfolio jump links go to their sections", async ({ page }) => {
+    await page.goto("projects/");
+    await page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Side projects" }).click();
+    await expect(page).toHaveURL(/#side-projects$/);
+    await expect(page.getByRole("heading", { level: 2, name: "Side projects" })).toBeInViewport();
+  });
+
   test("portfolio images all load", async ({ page }) => {
     await page.goto("projects/");
     const imgs = page.locator("main img");
     await expect(imgs.first()).toBeVisible();
     for (const img of await imgs.all()) {
       await img.scrollIntoViewIfNeeded();
-      expect(await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+      await expect
+        .poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0), {
+          message: await img.getAttribute("src") ?? "image",
+        })
+        .toBe(true);
     }
   });
 });
