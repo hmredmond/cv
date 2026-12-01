@@ -29,6 +29,17 @@ export type SideProject = {
   screenshot?: string;
 };
 
+export type HomeLabProject = {
+  slug: string;
+  title: string;
+  summary: string;
+  highlights: string[];
+  tech: string[];
+  /** Screenshot in public/assets/images/home-lab/ (taken from a local run with demo data). */
+  screenshot?: string;
+  status?: string;
+};
+
 export const featured: FeaturedProject[] = [
   {
     slug: "sales-hub",
@@ -156,16 +167,72 @@ export const sideProjects: SideProject[] = [
     links: [{ label: "Open Breeze", href: "https://breeze-planner.pages.dev/en" }],
     screenshot: "/assets/images/side-projects/breeze.jpg",
   },
+];
+
+// Self-hosted apps on Raspberry Pis at home. Not public, so screenshots use demo data.
+export const homeLab: HomeLabProject[] = [
   {
-    slug: "cv-site",
-    title: "This CV site",
+    slug: "audiobook-shelf",
+    title: "Audiobook Shelf",
     summary:
-      "A one-page CV and portfolio built to read well for recruiters and applicant tracking systems, and to print as a two-page A4 PDF. CI runs Playwright and axe on every pull request, and CLAUDE.md and Copilot instructions keep AI-assisted changes to the same standards.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Playwright", "axe", "GitHub Actions"],
-    links: [
-      { label: "Source on GitHub", href: "https://github.com/hmredmond/cv" },
-      { label: "Live site", href: "https://hmredmond.github.io/cv/" },
+      "A touch-friendly audiobook shelf and player for the family, served from a Raspberry Pi 2B and played from any phone, tablet or laptop.",
+    highlights: [
+      "Per-book resume that syncs across devices, an \"Up next\" queue and a \"Continue listening\" row",
+      "Streams straight off a USB drive or NAS with HTTP Range requests, so seeking never loads a whole file",
+      "Installable PWA with lock-screen controls, Chromecast and AirPlay, plus podcasts",
+      "Plain Python with no build step, chosen so it runs reliably on a 32-bit ARMv7 Pi",
     ],
-    screenshot: "/assets/images/side-projects/cv-site.jpg",
+    tech: ["Python", "Flask", "Waitress", "Vanilla JS", "PWA", "Media Session API", "Google Cast", "systemd", "Raspberry Pi 2B"],
+    screenshot: "/assets/images/home-lab/audiobook-shelf.jpg",
+  },
+  {
+    slug: "video-shelf",
+    title: "Video Shelf",
+    summary:
+      "The video sibling of the audiobook shelf: a poster shelf of films and series on the same Pi, watched from a phone, laptop or TV browser.",
+    highlights: [
+      "Resume that syncs across devices, multi-part titles with auto-play-next, and subtitles (.srt converted to WebVTT on the fly)",
+      "Cast or AirPlay to the TV, and an installable PWA that keeps the screen awake while playing",
+      "On-demand \"Convert for browsers\" with ffmpeg: a quick remux for H.264 MKVs, or a low-priority re-encode with progress and cancel",
+      "Never converts automatically, because a Pi 2B can't cope with it",
+    ],
+    tech: ["Python", "Flask", "Waitress", "Vanilla JS", "ffmpeg", "WebVTT", "PWA", "AirPlay & Google Cast", "systemd"],
+    screenshot: "/assets/images/home-lab/video-shelf.jpg",
+  },
+  {
+    slug: "home-storage",
+    title: "Home Storage",
+    summary:
+      "A self-hosted file manager for the family's photos, videos and documents: drag files or whole folders in from any device on the home network, with no cloud account needed.",
+    highlights: [
+      "Browse, rename, delete, and download files or zipped folders with live progress",
+      "Finds duplicate files and whole duplicate folders by comparing content, not names",
+      "Pulls photos and files in from Google Drive and Google Photos across several Google accounts",
+      "A network page that lists devices on the home network from the ARP table, with an nmap scan on demand",
+    ],
+    tech: ["Python", "Flask", "Vanilla JS", "Google Drive API", "Google Photos Picker API", "OAuth 2.0", "Pillow", "nmap", "systemd"],
+    screenshot: "/assets/images/home-lab/home-storage.jpg",
+  },
+  {
+    slug: "ecowater-dashboard",
+    title: "EcoWater Dashboard",
+    summary:
+      "Tracks our water softener and household water use: a scheduled logger pulls readings from EcoWater's cloud every 15 minutes, and a dashboard shows salt level, usage, flow and alerts.",
+    highlights: [
+      "Hourly usage for any day, compared with the same day last week and the all-time average",
+      "Salt level, flow rate and weekly usage trends, plus 7/14/30-day comparisons",
+      "Logger and dashboard are decoupled: readings go to weekly CSV files, so the page stays fast and read-only",
+      "Hand-drawn SVG charts with \"View data\" tables, and a gallons or litres setting",
+    ],
+    tech: ["Python", "Flask", "Waitress", "ecowater-softener API", "cron", "CSV", "SVG charts", "systemd"],
+    screenshot: "/assets/images/home-lab/ecowater-dashboard.jpg",
+  },
+  {
+    slug: "stream-monitor",
+    title: "Stream Monitor",
+    summary: "Monitors the water level of a nearby stream from a Raspberry Pi.",
+    highlights: [],
+    tech: ["Raspberry Pi"],
+    status: "In progress",
   },
 ];

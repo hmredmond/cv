@@ -38,7 +38,7 @@ test.describe("content", () => {
     for (const p of featured) {
       await expect(page.getByRole("heading", { level: 3, name: p.title })).toBeVisible();
     }
-    for (const name of ["Featured work", "Side projects", "Earlier work"]) {
+    for (const name of ["Featured work", "Side projects", "Home lab", "Earlier work"]) {
       await expect(page.getByRole("heading", { level: 2, name })).toBeVisible();
     }
   });

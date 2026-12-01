@@ -3,14 +3,14 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import Image from "next/image";
 import { site } from "@/content/cv";
-import { featured, sideProjects, type Link as ProjectLink } from "@/content/portfolio";
+import { featured, homeLab, sideProjects, type Link as ProjectLink } from "@/content/portfolio";
 import { projects as earlier } from "@/content/projects";
 import { ProjectCover } from "@/components/project-covers";
 
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "Hannah Redmond's portfolio: Keyloop Sales Hub, StatsBomb IQ Live and the Kitbag design system, plus side projects and earlier work for NCSC, BAE Systems and Symantec.",
+    "Hannah Redmond's portfolio: Keyloop Sales Hub, StatsBomb IQ Live and Kitbag, plus side projects, self-hosted Raspberry Pi apps and earlier work for NCSC and BAE.",
   alternates: { canonical: `${site.basePath}/projects/` },
 };
 
@@ -23,6 +23,7 @@ const hasFile = (publicPath?: string) => !!publicPath && existsSync(join(process
 const sections = [
   { id: "featured", label: "Featured work" },
   { id: "side-projects", label: "Side projects" },
+  { id: "home-lab", label: "Home lab" },
   { id: "earlier", label: "Earlier work" },
 ];
 
@@ -171,6 +172,63 @@ export default function Portfolio() {
                   <div className="mt-auto flex flex-col gap-2 pt-1">
                     <Tags items={p.tech} />
                     <Links links={p.links} />
+                  </div>
+                </div>
+              </article>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* ---------- Home lab ---------- */}
+      <section aria-labelledby="home-lab-title" className="mt-16">
+        <div className="mb-6 scroll-mt-6" id="home-lab">
+          <h2 id="home-lab-title" className="section-title !mb-2">Home lab</h2>
+          <p className="max-w-[44rem] text-muted">
+            I own and run my own software at home on Raspberry Pis. Our photos, films, audiobooks and household data stay
+            on our own hardware, and I can still reach and play them from anywhere over a private Tailscale network. These
+            apps aren&apos;t public, so the screenshots use demo content.
+          </p>
+        </div>
+        <ul className="grid gap-4 sm:grid-cols-2">
+          {homeLab.map((p) => (
+            <li key={p.slug}>
+              <article
+                aria-labelledby={`lab-${p.slug}`}
+                className="flex h-full flex-col gap-3 rounded-2xl border border-border bg-surface p-3 pb-5"
+              >
+                {hasFile(p.screenshot) && (
+                  <Image
+                    src={`${site.basePath}${p.screenshot}`}
+                    alt={`${p.title} running with demo content`}
+                    width={1280}
+                    height={800}
+                    loading="lazy"
+                    sizes="(min-width: 640px) 24rem, 100vw"
+                    className="aspect-[16/10] h-auto w-full rounded-xl border border-border object-cover object-top"
+                  />
+                )}
+                <div className="flex flex-1 flex-col gap-3 px-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 id={`lab-${p.slug}`} className="text-lg font-semibold">
+                      {p.title}
+                    </h3>
+                    <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[0.8rem] font-medium text-accent">
+                      {p.status ?? "Self-hosted"}
+                    </span>
+                  </div>
+                  <p className="text-[0.95rem]">{p.summary}</p>
+                  {p.highlights.length > 0 && (
+                    <ul className="role-bullets list-disc pl-5 text-[0.92rem]">
+                      {p.highlights.map((h) => (
+                        <li key={h} className="my-1 pl-1">
+                          {h}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  <div className="mt-auto pt-1">
+                    <Tags items={p.tech} />
                   </div>
                 </div>
               </article>
