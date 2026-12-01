@@ -1,26 +1,30 @@
-### Online Jekyll Based CV code
+# Hannah Redmond — online CV
 
-This theme was originally written by Xiaoying Riley at 3rd Wave Media (http://themes.3rdwavemedia.com/). 
-Visit her website for more themes [http://themes.3rdwavemedia.com/](http://themes.3rdwavemedia.com/)
+**Live:** https://hmredmond.github.io/cv/
 
-I have extended and developer the code written by [https://github.com/sharu725](https://github.com/sharu725/online-cv)
+A single-page CV and project portfolio, built to be quick for recruiters to scan, readable by applicant tracking systems, and to print as a clean two-page A4 PDF.
 
-Updates and Improvements Made:
+## Stack
+- **Next.js** (App Router, TypeScript) with static export, deployed to **GitHub Pages** by GitHub Actions
+- **Tailwind CSS v4** with semantic colour tokens; light, dark and system themes via `next-themes`
+- **Playwright** end-to-end tests with **axe** accessibility checks, run in CI on every pull request
+- AI-assisted workflow: `CLAUDE.md` and `.github/copilot-instructions.md` give Claude Code and GitHub Copilot the project's standards
 
-* Converted custom LESS code to SASS
-* Added custom Gulp workflow to check for:
-    * Accessibility
-    * HMTL linting
-    * JS and CSS minification
-    * SCSS compilation
-* Added concept of Achievements
-* Added ability to download hard copy of CV
-* Added clear outline to current role details
-* Added concept of 'other skills' - i.e. skills with a score of less than 50%
+## Getting started
+```bash
+npm install
+npx playwright install chromium   # first time only
+npm run dev                        # http://localhost:3000/cv
+```
 
+## Updating the CV
+1. Edit `src/content/cv.ts`.
+2. `npm run check` — lint, type-check, build and run the Playwright suite.
+3. `npm run pdf` — regenerate the downloadable PDF from the print styles.
+4. Commit and push to `master`; the workflow tests and deploys.
 
-More enhancements to come including:
-* using the themes to demonstrate different layouts
-* secondary pages with project examples
-* secondary pages with comments / reviews
-* non work achievements
+## What the tests cover
+Content order and current role · PDF download · portfolio images · axe (WCAG 2.2 AA) in light and dark on every page · skip link and keyboard theme switching · 320px layout with no horizontal scroll · theme persistence · print fits two A4 pages · title, description, canonical and JSON-LD.
+
+## One-time GitHub setup
+Repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.

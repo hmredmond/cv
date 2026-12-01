@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic colour tokens — one value per theme */
+:root {
+  --background: #fbfaf7;
+  --surface: #ffffff;
+  --foreground: #1b1d21;
+  --muted: #5a5e66;
+  --border: #e3e0d8;
+  --accent: #0e6a5e;
+  --accent-soft: #e3f1ee;
+  --focus: #0b57d0;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #131519;
+  --surface: #1b1e23;
+  --foreground: #e9e7e2;
+  --muted: #a6aab2;
+  --border: #2d3138;
+  --accent: #6fd3c1;
+  --accent-soft: #17302c;
+  --focus: #8ab4ff;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-focus: var(--focus);
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-serif4), Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "kern", "liga", "cv11";
+  }
+  a {
+    @apply text-accent underline underline-offset-[0.18em] decoration-1 hover:decoration-2;
+  }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  main:focus {
+    outline: none;
+  }
+}
+
+@layer components {
+  .section-title {
+    @apply mb-5 flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.14em] text-muted;
+  }
+  .section-title::after {
+    content: "";
+    @apply h-px flex-1 bg-border;
+  }
+  .role-bullets li::marker {
+    color: var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Print: a clean, two-page A4 CV ---------- */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm;
+  }
+  :root,
+  .dark {
+    --background: #fff;
+    --surface: #fff;
+    --foreground: #111;
+    --muted: #444;
+    --border: #d4d4d4;
+    --accent: #0e5a50;
+    --accent-soft: #fff;
+    color-scheme: light;
+  }
+  html {
+    font-size: 12.4px;
+  }
+  body {
+    line-height: 1.38;
+  }
+  a {
+    color: var(--foreground);
+    text-decoration: none;
+  }
+  .print-hidden {
+    display: none !important;
+  }
+  .print-flat {
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+  .role,
+  .role-bullets li,
+  .row {
+    break-inside: avoid;
+  }
+}
