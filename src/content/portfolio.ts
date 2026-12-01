@@ -108,7 +108,7 @@ export const sideProjects: SideProject[] = [
     summary:
       "Load, compare and question historical daily stock prices. Chart up to eight tickers over 3 months to 10 years, then ask plain-English questions about the data — drawdowns, best days, correlation — using your own AI provider and keys, kept in the browser. Includes a watchlist, breakout scanner, alerts and data download.",
     tech: ["AI (bring your own key)", "Market data APIs", "Data visualisation", "Cloudflare Workers"],
-    links: [{ label: "Open prob.ly", href: "https://probly.hannahredmond.co.uk/" }],
+    links: [{ label: "Open prob.ly", href: "https://probly.hmr0001.workers.dev/" }],
     screenshot: "/assets/images/side-projects/probly.jpg",
   },
   {

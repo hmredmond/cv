@@ -9,7 +9,7 @@ import { chromium } from "@playwright/test";
 const sites = [
   { slug: "polar-is", url: "https://polaris-next.hmr0001.workers.dev/en-us" },
   { slug: "review-radar", url: "https://review-radar.pages.dev/en" },
-  { slug: "probly", url: "https://probly.hannahredmond.co.uk/" },
+  { slug: "probly", url: "https://probly.hmr0001.workers.dev/" },
   { slug: "calcthemarket", url: "https://calcthemarket.pages.dev/en/" },
   { slug: "i18n-reviewer", url: "https://i18n-reviewer.pages.dev/" },
   { slug: "little-keys", url: "https://little-keys-d2a.pages.dev/" },
