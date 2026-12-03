@@ -15,7 +15,7 @@ const sites = [
   { slug: "i18n-reviewer", url: "https://i18n-reviewer.pages.dev/" },
   { slug: "little-keys", url: "https://little-keys-d2a.pages.dev/" },
   { slug: "spell-stars", url: "https://spell-stars.pages.dev/" },
-  { slug: "breeze", url: "https://breeze-planner.pages.dev/en" },
+  { slug: "covered", url: "https://covered.hannahredmond.co.uk/" },
 ];
 
 const only = process.argv.slice(2);

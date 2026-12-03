@@ -168,13 +168,13 @@ export const sideProjects: SideProject[] = [
     screenshot: "/assets/images/side-projects/spell-stars.jpg",
   },
   {
-    slug: "breeze",
+    slug: "covered",
     title: "Breeze",
     summary:
-      "A holiday planner for parents: fit camps, clubs and downtime for the school holidays together in one place, whatever the weather.",
-    tech: ["Responsive web app", "Internationalised routes", "Cloudflare Pages"],
-    links: [{ label: "Open Breeze", href: "https://breeze-planner.pages.dev/en" }],
-    screenshot: "/assets/images/side-projects/breeze.jpg",
+      "A parents' planner for every school holiday, whatever the weather: organise camps, clubs, childcare and calm days in one place, so the whole break is covered.",
+    tech: ["Responsive web app", "UK English", "Cloudflare"],
+    links: [{ label: "Open Breeze", href: "https://covered.hannahredmond.co.uk/" }],
+    screenshot: "/assets/images/side-projects/covered.jpg",
   },
 ];
 
