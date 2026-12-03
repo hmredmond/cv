@@ -110,7 +110,7 @@ export const sideProjects: SideProject[] = [
     summary:
       "An unofficial companion for Polar fitness watches. Connect a Polar Flow account to get one daily readiness view of HRV, sleep and training load with a suggested action, unlimited trends, zone balance, and a coach dashboard with shareable readiness links. No trackers, and one click deletes all your data.",
     tech: ["Polar Flow integration", "Data visualisation", "Encrypted sessions", "English & US English", "Cloudflare Workers"],
-    links: [{ label: "Open polar.is", href: "https://polaris-next.hmr0001.workers.dev/en-us" }],
+    links: [{ label: "Open polar.is", href: "https://polaris.hannahredmond.co.uk/" }],
     screenshot: "/assets/images/side-projects/polar-is.jpg",
   },
   {
@@ -155,7 +155,7 @@ export const sideProjects: SideProject[] = [
     summary:
       "Piano lessons for children aged 4 and up: 24 ten-minute weekly lessons with colour-coded notes, falling-note practice and sheet music that gradually loses its colour hints. Listens to a real piano through the microphone, records and plays back, and responds to voice commands. No account needed.",
     tech: ["Microphone note detection", "Voice commands", "Touch & keyboard input", "English & French", "Cloudflare Pages"],
-    links: [{ label: "Open Little Keys", href: "https://little-keys-d2a.pages.dev/" }],
+    links: [{ label: "Open Little Keys", href: "https://little-keys.thebuddinglearner.com/" }],
     screenshot: "/assets/images/side-projects/little-keys.jpg",
   },
   {
@@ -164,7 +164,7 @@ export const sideProjects: SideProject[] = [
     summary:
       "Free weekly spelling practice for UK primary schools, Reception to Year 6: word lists, quizzes, word searches, crosswords, dictation and phonics games matched to the National Curriculum.",
     tech: ["Educational games", "UK National Curriculum", "Cloudflare Pages"],
-    links: [{ label: "Open Spell Stars", href: "https://spell-stars.pages.dev/" }],
+    links: [{ label: "Open Spell Stars", href: "https://spell-stars.thebuddinglearner.com/" }],
     screenshot: "/assets/images/side-projects/spell-stars.jpg",
   },
   {

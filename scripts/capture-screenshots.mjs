@@ -5,9 +5,10 @@
 import { mkdir } from "node:fs/promises";
 import { chromium } from "@playwright/test";
 
-// Keep in sync with the `slug` fields in src/content/portfolio.ts
+// Keep in sync with the `slug` fields in src/content/portfolio.ts.
+// These are the addresses to capture, which can differ from the public links on the cards.
 const sites = [
-  { slug: "your-party-invite", url: "https://yourpartyinvite.com/" },
+  { slug: "your-party-invite", url: "https://yourpartyinvite.hmr0001.workers.dev/" },
   { slug: "polar-is", url: "https://polaris-next.hmr0001.workers.dev/en-us" },
   { slug: "review-radar", url: "https://review-radar.pages.dev/en" },
   { slug: "probly", url: "https://probly.hmr0001.workers.dev/" },
@@ -15,7 +16,7 @@ const sites = [
   { slug: "i18n-reviewer", url: "https://i18n-reviewer.pages.dev/" },
   { slug: "little-keys", url: "https://little-keys-d2a.pages.dev/" },
   { slug: "spell-stars", url: "https://spell-stars.pages.dev/" },
-  { slug: "covered", url: "https://covered.hannahredmond.co.uk/" },
+  { slug: "covered", url: "https://cover-the-gap.hmr0001.workers.dev/" },
 ];
 
 const only = process.argv.slice(2);
