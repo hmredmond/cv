@@ -169,11 +169,11 @@ export const sideProjects: SideProject[] = [
   },
   {
     slug: "covered",
-    title: "Breeze",
+    title: "Covered",
     summary:
       "A parents' planner for every school holiday, whatever the weather: organise camps, clubs, childcare and calm days in one place, so the whole break is covered.",
     tech: ["Responsive web app", "UK English", "Cloudflare"],
-    links: [{ label: "Open Breeze", href: "https://covered.hannahredmond.co.uk/" }],
+    links: [{ label: "Open Covered", href: "https://covered.hannahredmond.co.uk/" }],
     screenshot: "/assets/images/side-projects/covered.jpg",
   },
 ];
