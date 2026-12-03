@@ -96,6 +96,15 @@ export const featured: FeaturedProject[] = [
 
 export const sideProjects: SideProject[] = [
   {
+    slug: "spell-stars",
+    title: "Spell Stars",
+    summary:
+      "Free weekly spelling practice for UK primary schools, Reception to Year 6: word lists, quizzes, word searches, crosswords, dictation and phonics games matched to the National Curriculum.",
+    tech: ["Educational games", "UK National Curriculum", "Cloudflare Pages"],
+    links: [{ label: "Open Spell Stars", href: "https://spell-stars.thebuddinglearner.com/" }],
+    screenshot: "/assets/images/side-projects/spell-stars.jpg",
+  },
+  {
     slug: "your-party-invite",
     title: "Your Party Invite",
     summary:
@@ -105,6 +114,24 @@ export const sideProjects: SideProject[] = [
     screenshot: "/assets/images/side-projects/your-party-invite.jpg",
   },
   {
+    slug: "review-radar",
+    title: "ReviewRadar",
+    summary:
+      "A free, open-source GitHub pull request dashboard. Scores every PR's complexity from 0 to 100, pulls PRs from many repos into one list, flags what needs your review and what's blocked, and plots complexity, age, size and status on a radar chart, with live refresh, notifications and team reports.",
+    tech: ["GitHub API", "Data visualisation", "Cloudflare Workers", "DOMPurify", "English & French"],
+    links: [{ label: "Open ReviewRadar", href: "https://review-radar.toolsfortechies.dev/" }],
+    screenshot: "/assets/images/side-projects/review-radar.jpg",
+  },
+  {
+    slug: "little-keys",
+    title: "Little Keys",
+    summary:
+      "Piano lessons for children aged 4 and up: 24 ten-minute weekly lessons with colour-coded notes, falling-note practice and sheet music that gradually loses its colour hints. Listens to a real piano through the microphone, records and plays back, and responds to voice commands. No account needed.",
+    tech: ["Microphone note detection", "Voice commands", "Touch & keyboard input", "English & French", "Cloudflare Pages"],
+    links: [{ label: "Open Little Keys", href: "https://little-keys.thebuddinglearner.com/" }],
+    screenshot: "/assets/images/side-projects/little-keys.jpg",
+  },
+  {
     slug: "polar-is",
     title: "polar.is",
     summary:
@@ -112,15 +139,6 @@ export const sideProjects: SideProject[] = [
     tech: ["Polar Flow integration", "Data visualisation", "Encrypted sessions", "English & US English", "Cloudflare Workers"],
     links: [{ label: "Open polar.is", href: "https://polaris.hannahredmond.co.uk/" }],
     screenshot: "/assets/images/side-projects/polar-is.jpg",
-  },
-  {
-    slug: "review-radar",
-    title: "ReviewRadar",
-    summary:
-      "A free, open-source GitHub pull request dashboard. Scores every PR's complexity from 0 to 100, pulls PRs from many repos into one list, flags what needs your review and what's blocked, and plots complexity, age, size and status on a radar chart, with live refresh, notifications and team reports.",
-    tech: ["GitHub API", "Data visualisation", "Cloudflare Workers", "DOMPurify", "English & French"],
-    links: [{ label: "Open ReviewRadar", href: "https://review-radar.pages.dev/en" }],
-    screenshot: "/assets/images/side-projects/review-radar.jpg",
   },
   {
     slug: "probly",
@@ -148,24 +166,6 @@ export const sideProjects: SideProject[] = [
     tech: ["Internationalisation", "GitHub API", "AI-assisted translation", "Cloudflare Pages"],
     links: [{ label: "Open i18n Reviewer", href: "https://i18n-reviewer.pages.dev/" }],
     screenshot: "/assets/images/side-projects/i18n-reviewer.jpg",
-  },
-  {
-    slug: "little-keys",
-    title: "Little Keys",
-    summary:
-      "Piano lessons for children aged 4 and up: 24 ten-minute weekly lessons with colour-coded notes, falling-note practice and sheet music that gradually loses its colour hints. Listens to a real piano through the microphone, records and plays back, and responds to voice commands. No account needed.",
-    tech: ["Microphone note detection", "Voice commands", "Touch & keyboard input", "English & French", "Cloudflare Pages"],
-    links: [{ label: "Open Little Keys", href: "https://little-keys.thebuddinglearner.com/" }],
-    screenshot: "/assets/images/side-projects/little-keys.jpg",
-  },
-  {
-    slug: "spell-stars",
-    title: "Spell Stars",
-    summary:
-      "Free weekly spelling practice for UK primary schools, Reception to Year 6: word lists, quizzes, word searches, crosswords, dictation and phonics games matched to the National Curriculum.",
-    tech: ["Educational games", "UK National Curriculum", "Cloudflare Pages"],
-    links: [{ label: "Open Spell Stars", href: "https://spell-stars.thebuddinglearner.com/" }],
-    screenshot: "/assets/images/side-projects/spell-stars.jpg",
   },
   {
     slug: "covered",
