@@ -7,6 +7,7 @@ import { chromium } from "@playwright/test";
 
 // Keep in sync with the `slug` fields in src/content/portfolio.ts
 const sites = [
+  { slug: "your-party-invite", url: "https://yourpartyinvite.com/" },
   { slug: "polar-is", url: "https://polaris-next.hmr0001.workers.dev/en-us" },
   { slug: "review-radar", url: "https://review-radar.pages.dev/en" },
   { slug: "probly", url: "https://probly.hmr0001.workers.dev/" },

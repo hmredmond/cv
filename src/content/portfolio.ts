@@ -96,6 +96,15 @@ export const featured: FeaturedProject[] = [
 
 export const sideProjects: SideProject[] = [
   {
+    slug: "your-party-invite",
+    title: "Your Party Invite",
+    summary:
+      "Online invites for children's parties that do the chasing for you. Each party gets its own web address and each guest a personal link to RSVP in one tap, with no app or account. Organisers track replies, get email or WhatsApp alerts, and print 5×7 cards with a QR code for each guest. Party details are encrypted with the organiser's passphrase and deleted the day after the party.",
+    tech: ["Per-party subdomains", "Passphrase encryption", "Email sign-in codes", "QR codes & PDF export", "WhatsApp & email alerts"],
+    links: [{ label: "Open Your Party Invite", href: "https://yourpartyinvite.com/" }],
+    screenshot: "/assets/images/side-projects/your-party-invite.jpg",
+  },
+  {
     slug: "polar-is",
     title: "polar.is",
     summary:

@@ -12,11 +12,11 @@ export const site = {
   github: "hmredmond",
   pdf: "/assets/files/hannah_redmond_fed_cv.pdf",
   description:
-    "Senior software engineer specialising in front end: accessible React and TypeScript UI, design systems, Playwright testing and AI-assisted developer tooling. 20+ years' experience.",
+    "Senior software engineer specialising in front end: accessible React and TypeScript UI, design systems, Playwright testing and AI-assisted developer tooling. 25+ years' experience.",
 };
 
 export const summary =
-  "Senior software engineer specialising in front end, with over 20 years in commercial software and web development, building product UI in React and TypeScript. I care about quality at scale: accessible, well-tested interfaces, and the shared foundations behind them — design systems, front end standards, test automation and CI workflows. I'm especially interested in developer tooling, and I use Claude and GitHub Copilot, and build reusable AI skills, to take repetitive work off developers' plates and make good practice the default. I've led and mentored front end teams along the way.";
+  "Senior software engineer specialising in front end, with over 25 years in commercial software and web development, building product UI in React and TypeScript. I care about quality at scale: accessible, well-tested interfaces, and the shared foundations behind them — design systems, front end standards, test automation and CI workflows. I'm especially interested in developer tooling, and I use Claude and GitHub Copilot, and build reusable AI skills, to take repetitive work off developers' plates and make good practice the default. I've led and mentored front end teams along the way.";
 
 export const highlights = [
   {
